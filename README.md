@@ -1,4 +1,4 @@
-# Trading Analytics
+# Trading Analytics — замена TradingView
 
 Друзья, всем привет!
 
