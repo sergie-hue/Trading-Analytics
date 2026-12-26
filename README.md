@@ -1,4 +1,4 @@
-# Trading Analytics — замена TradingView
+# Trading Analytics - аналог TradingView для анализа рынков
 
 Друзья, всем привет!
 
